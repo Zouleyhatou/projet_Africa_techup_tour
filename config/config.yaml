@@ -1,0 +1,30 @@
+project:
+  name: Africa TechUp Tour ETL Pipeline
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  logs: logs
+
+sources:
+  csv:
+    description: CSV source from Google Drive
+    url: https://drive.google.com/uc?id=CSV_FILE_ID
+    output_file: csv_data_raw.csv
+
+  web:
+    description: Web scraping source
+    base_url: https://books.toscrape.com
+
+  sql:
+    description: SQL database source
+    database: data/source.db
+
+spark:
+  app_name: africa_techup_spark_app
+
+minio:
+  endpoint: http://minio:9000
+  access_key: minioadmin
+  secret_key: minioadmin
+  bucket: data-lake

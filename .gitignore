@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnements virtuels
+venv/
+.env
+
+# Données
+data/raw/
+data/processed/
+
+# Logs
+logs/
+
+# Airflow
+airflow.db
+airflow.cfg
+
+# Docker
+*.log
